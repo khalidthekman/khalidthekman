@@ -8,7 +8,7 @@
 <ul>
   <li><strong>Strong:</strong> HTML, CSS, Lego SPIKE PRIME, project design</li>
   <li><strong>Medium:</strong> Python, Git, GitHub, Terminal Use</li>
-  <li><strong>Learning:</strong> JavaScript, Java, advanced web development, Rust, AI Stack, Machine Learning</li>
+  <li><strong>Learning:</strong> JavaScript, Java, advanced web development, Rust, Machine Learning</li>
 </ul>
 
 <div align="center">
