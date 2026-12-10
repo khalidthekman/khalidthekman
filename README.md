@@ -8,7 +8,7 @@
 <ul>
   <li><strong>Strong:</strong> HTML, CSS, Lego SPIKE PRIME, project design</li>
   <li><strong>Medium:</strong> Python, Git, GitHub, Terminal Use</li>
-  <li><strong>Learning:</strong> JavaScript, Java, advanced web development, Rust</li>
+  <li><strong>Learning:</strong> Lua, JavaScript, Java, advanced web development, Rust</li>
    <li><strong>Looking into:</strong> Quantum Computing and Software, Qiskit, OpenQASM, Machine Learning</li>
 </ul>
 
