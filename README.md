@@ -16,7 +16,7 @@
    <h3>Tools & IDE's</h3>
 </div>
 <ul>
-  <li>VS Code, PyCharm, Zed, Roblox Studio + Eclipse Animator</li>
+  <li>VS Code, OpenCode, Zed, Roblox Studio + Eclipse Animator</li>
 </ul>
 
 <div align="center">
