@@ -20,5 +20,6 @@
 </ul>
 
 <div align="center">
+   <p>NOTE: I made this acc in 2022, then used a different one till around october 2026. Commits from that time frame are from repos I moved over. Treat "January 2022" as "October 2026"</p>
 <a href="https://git.io/streak-stats"><img src="https://streak-stats.demolab.com?user=khalidthekman&theme=vue-dark&timezone=EST&mode=weekly" alt="GitHub Streak" /></a>
 </div>
